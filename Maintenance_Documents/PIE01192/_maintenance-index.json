@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-26T04:26:10.915Z",
+  "records": [
+    {
+      "path": "Maintenance_Documents/PIE01192/20261226_112545_729_303c69a9ec_PIEBD-576.pdf",
+      "sha": "56249e3ce3f76f05fb2a5ad44b43b381aa97d78a",
+      "equipmentCode": "PIE01192",
+      "originalName": "PIEBD-576.pdf",
+      "reportCode": "PIEBD-576",
+      "mimeType": "application/pdf",
+      "size": 62523,
+      "uploadedAt": "2026-12-26T04:25:45.729Z",
+      "maintenance": "No need",
+      "actual": "2026-12-23",
+      "nextDate": "2027-03-23",
+      "maintenanceStatus": "",
+      "mappingStatus": "MATCHED",
+      "requestedEquipmentCode": "PIE01192"
+    }
+  ]
+}
